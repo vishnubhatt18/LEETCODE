@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/vishnubhatt18/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
 | [1004-max-consecutive-ones-iii](https://github.com/vishnubhatt18/LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
 | [1920-build-array-from-permutation](https://github.com/vishnubhatt18/LEETCODE/tree/master/1920-build-array-from-permutation) |
+| [1929-concatenation-of-array](https://github.com/vishnubhatt18/LEETCODE/tree/master/1929-concatenation-of-array) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/vishnubhatt18/LEETCODE/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 ## Math
 |  |
@@ -64,4 +65,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/vishnubhatt18/LEETCODE/tree/master/1920-build-array-from-permutation) |
+| [1929-concatenation-of-array](https://github.com/vishnubhatt18/LEETCODE/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
