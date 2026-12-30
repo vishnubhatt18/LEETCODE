@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vishnubhatt18/LEETCODE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0643-maximum-average-subarray-i](https://github.com/vishnubhatt18/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
 | [1004-max-consecutive-ones-iii](https://github.com/vishnubhatt18/LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/vishnubhatt18/LEETCODE/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1470-shuffle-the-array](https://github.com/vishnubhatt18/LEETCODE/tree/master/1470-shuffle-the-array) |
 | [1672-richest-customer-wealth](https://github.com/vishnubhatt18/LEETCODE/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/vishnubhatt18/LEETCODE/tree/master/1920-build-array-from-permutation) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/vishnubhatt18/LEETCODE/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/vishnubhatt18/LEETCODE/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2525-categorize-box-according-to-criteria](https://github.com/vishnubhatt18/LEETCODE/tree/master/2525-categorize-box-according-to-criteria) |
 ## Bit Manipulation
 |  |
